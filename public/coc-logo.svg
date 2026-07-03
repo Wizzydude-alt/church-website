@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Outer gold ring -->
+  <circle cx="100" cy="100" r="98" fill="#d97706" />
+  <!-- Inner dark ring -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#78350f" stroke-width="2.5" />
+  <!-- White inner background -->
+  <circle cx="100" cy="100" r="86" fill="#ffffff" />
+  <!-- Cross symbol at top center -->
+  <rect x="94" y="22" width="12" height="36" rx="3" fill="#d97706" />
+  <rect x="78" y="32" width="44" height="12" rx="3" fill="#d97706" />
+  <!-- COC large text -->
+  <text
+    x="100"
+    y="115"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="46"
+    font-weight="900"
+    fill="#92400e"
+    letter-spacing="3"
+  >COC</text>
+  <!-- Divider line -->
+  <line x1="34" y1="126" x2="166" y2="126" stroke="#d97706" stroke-width="1.5" />
+  <!-- RSUST text -->
+  <text
+    x="100"
+    y="148"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-size="16"
+    font-weight="700"
+    fill="#92400e"
+    letter-spacing="4"
+  >RSUST</text>
+  <!-- Bottom small text -->
+  <text
+    x="100"
+    y="168"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="9"
+    font-weight="600"
+    fill="#b45309"
+    letter-spacing="1.5"
+  >PORT HARCOURT</text>
+  <!-- Decorative dots at sides -->
+  <circle cx="30" cy="100" r="4" fill="#d97706" />
+  <circle cx="170" cy="100" r="4" fill="#d97706" />
+</svg>
