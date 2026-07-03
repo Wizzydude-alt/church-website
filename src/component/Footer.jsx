@@ -105,7 +105,7 @@ function Footer() {
           <p className="text-xs text-neutral-400 mb-4 leading-relaxed">
             Have a question or feedback? Submit a quick message to our team below.
           </p>
-          <form className="flex flex-col gap-2 max-w-xs" onSubmit={(e) => e.preventDefault()}>
+          <form className="flex flex-col gap-2 max-w-xs" onSubmit={(e) => { e.preventDefault(); window.location.reload(); }}>
             <input
               className="bg-neutral-800 border border-neutral-700 text-white placeholder-neutral-500 text-xs rounded-xl px-4 py-3 focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500 transition-all"
               type="text"

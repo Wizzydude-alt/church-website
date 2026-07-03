@@ -18,7 +18,7 @@ function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 w-full">
       {/* Top Announcement Bar */}
-      <div className="bg-neutral-900 text-neutral-300 text-[11px] md:text-xs py-2 px-4 md:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 border-b border-neutral-800">
+      <div className="hidden md:flex bg-neutral-900 text-neutral-300 text-[11px] md:text-xs py-2 px-4 md:px-8 flex-col sm:flex-row justify-between items-center gap-2 border-b border-neutral-800">
         <div className="flex items-center gap-2 font-medium">
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
           <p>Service Days: Tue (6:30 AM Online) | Thur (6:00 PM) | Sun (9:00 AM)</p>

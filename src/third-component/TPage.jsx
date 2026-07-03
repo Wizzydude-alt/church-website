@@ -79,13 +79,10 @@ function TPage() {
 
             {/* Contact Form — takes 2/3 */}
             <div className="lg:col-span-2 bg-white rounded-3xl border border-neutral-200/60 shadow-xl p-8 md:p-10">
-              <h2 className="font-serif text-2xl md:text-3xl font-extrabold text-neutral-900 mb-2">
+              <h2 className="font-serif text-2xl md:text-3xl font-extrabold text-neutral-900 mb-8">
                 Send Us a Message
               </h2>
-              <p className="text-neutral-500 text-sm font-medium mb-8">
-                We typically respond within 24 hours. May God bless you as you reach out.
-              </p>
-              <form className="flex flex-col gap-4" onSubmit={(e) => e.preventDefault()}>
+              <form className="flex flex-col gap-4" onSubmit={(e) => { e.preventDefault(); window.location.reload(); }}>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-1.5">
                     <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Full Name</label>
