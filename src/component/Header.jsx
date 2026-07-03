@@ -47,14 +47,11 @@ function Header() {
                   className="w-10 h-10 md:w-12 md:h-12 rounded-full shadow-md object-cover group-hover:scale-105 transition-transform duration-300"
                 />
                 <div className="flex flex-col">
-                  <span className="font-serif text-sm md:text-base font-extrabold tracking-tight text-neutral-900 leading-none group-hover:text-amber-600 transition-colors duration-300">
-                    CAMPUS CHURCH
+                  <span className="font-serif text-sm md:text-base font-black tracking-tight text-black leading-none group-hover:text-amber-600 transition-colors duration-300">
+                    CHURCH OF CHRIST
                   </span>
-                  <span className="font-serif text-[10px] md:text-xs font-bold tracking-tight text-neutral-900 leading-none mt-0.5 group-hover:text-amber-600 transition-colors duration-300">
-                    OF CHRIST
-                  </span>
-                  <span className="text-[8px] font-bold tracking-[0.15em] text-amber-600 uppercase mt-0.5 leading-none">
-                    RSU, Port Harcourt
+                  <span className="text-[10px] md:text-[11px] font-black tracking-[0.15em] text-black uppercase mt-1 leading-none">
+                    RSU, PORTHARCOURT
                   </span>
                 </div>
               </Link>

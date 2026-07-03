@@ -16,14 +16,11 @@ function Footer() {
               className="w-10 h-10 rounded-full shadow-md object-cover group-hover:scale-105 transition-transform duration-300"
             />
             <div className="flex flex-col">
-              <span className="font-serif text-sm font-extrabold tracking-tight text-white leading-none">
-                CAMPUS CHURCH
+              <span className="font-serif text-sm md:text-base font-black tracking-tight text-white leading-none">
+                CHURCH OF CHRIST
               </span>
-              <span className="font-serif text-[10px] font-bold tracking-tight text-white leading-none mt-0.5">
-                OF CHRIST
-              </span>
-              <span className="text-[8px] font-bold tracking-[0.15em] text-amber-500 uppercase mt-0.5 leading-none">
-                RSU, Port Harcourt
+              <span className="text-[10px] md:text-[11px] font-black tracking-[0.15em] text-white uppercase mt-1 leading-none">
+                RSU, PORTHARCOURT
               </span>
             </div>
           </Link>
