@@ -50,7 +50,7 @@ function First() {
         </div>
 
         {/* Right Column - Styled Floating Image Frame */}
-        <div className="w-full lg:w-1/2 hidden lg:flex justify-center relative">
+        <div className="w-full lg:w-1/2 flex justify-center relative">
           <div className="relative w-full max-w-md h-[300px] sm:h-[400px]">
             {/* Background decorative blob */}
             <div className="absolute -top-6 -left-6 w-32 h-32 bg-amber-500/10 rounded-full blur-2xl"></div>

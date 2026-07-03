@@ -21,7 +21,7 @@ function Second(props) {
         <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-20">
 
           {/* LEFT — Stacked Image Composition */}
-          <div className="w-full lg:w-1/2 flex justify-center">
+          <div className="w-full lg:w-1/2 hidden lg:flex justify-center">
             <div className="relative w-full max-w-sm">
 
               {/* Large main image */}
