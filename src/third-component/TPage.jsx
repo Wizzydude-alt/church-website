@@ -82,7 +82,7 @@ function TPage() {
               <h2 className="font-serif text-2xl md:text-3xl font-extrabold text-neutral-900 mb-8">
                 Send Us a Message
               </h2>
-              <form className="flex flex-col gap-4" onSubmit={(e) => { e.preventDefault(); alert('Message sent successfully!'); window.location.reload(); }}>
+              <form className="flex flex-col gap-4" onSubmit={(e) => { e.preventDefault(); window.location.reload(); }}>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-1.5">
                     <label className="text-xs font-bold text-neutral-500 uppercase tracking-wider">Full Name</label>
