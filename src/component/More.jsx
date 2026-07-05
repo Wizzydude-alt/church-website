@@ -84,11 +84,11 @@ function More(props) {
               </div>
             </div>
 
-            {/* Sis Elmada Attah */}
+            {/* Sis Elmonda Attah */}
             <div className="bg-white rounded-2xl p-4 border border-neutral-200/60 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 flex flex-col items-center text-center">
-              <img className="w-24 h-24 object-cover rounded-full border-2 border-amber-500/20 shadow-sm mb-3 transform hover:scale-105 transition-transform duration-500" src={props.img8} alt="Sis Elmada Attah" />
+              <img className="w-24 h-24 object-cover rounded-full border-2 border-amber-500/20 shadow-sm mb-3 transform hover:scale-105 transition-transform duration-500" src={props.img8} alt="Sis Elmonda Attah" />
               <div className="text-xs sm:text-sm font-bold text-neutral-900 leading-tight">
-                <p>Sis Elmada Attah</p>
+                <p>Sis Elmonda Attah</p>
                 <p className="text-[10px] text-neutral-400 font-semibold mt-1">Member</p>
               </div>
             </div>
